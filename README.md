@@ -27,7 +27,7 @@
 
 <!-- CASE IDENTIFICATION -->
 <div align="center">
-  <img width="100%" src="./assets/case-file-card.svg" alt="事件ファイル // Case File Nº 001 — Edogawa Conan" />
+  <img width="100%" src="./assets/case-file-card.svg?v=2" alt="事件ファイル // Case File Nº 001 — Edogawa Conan" />
 </div>
 
 <div align="center">

@@ -176,8 +176,8 @@
 
       <!-- Subject ID pill -->
       <text x="352" y="82" class="subj-lbl">SUBJECT IDENTIFICATION:</text>
-      <rect x="530" y="67" width="138" height="21" rx="4" fill="#2A1525" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="599" y="82" class="tbl-hdr" text-anchor="middle">EDOGAWA CONAN</text>
+      <rect x="546" y="67" width="144" height="21" rx="4" fill="#2A1525" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="618" y="82" class="tbl-hdr" text-anchor="middle">EDOGAWA CONAN</text>
 
       <!-- Bio lines -->
       <text x="352" y="109" class="intro">A body trapped in time. A mind that never stopped searching.</text>
