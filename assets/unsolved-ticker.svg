@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="1000" height="54">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0C15"/>
+      <stop offset="50%" stop-color="#171120"/>
+      <stop offset="100%" stop-color="#0B0C15"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1000" height="54" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      fill: #E5A8BA;
+    }
+    .msg1 { animation: s1 12s linear infinite; }
+    .msg2 { animation: s2 12s linear infinite; }
+    .msg3 { animation: s3 12s linear infinite; }
+    @keyframes s1 { 0%, 30% { opacity: 1; } 34%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes s2 { 0%, 33% { opacity: 0; } 36%, 63% { opacity: 1; } 67%, 100% { opacity: 0; } }
+    @keyframes s3 { 0%, 66% { opacity: 0; } 69%, 96% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="54" fill="url(#bg)"/>
+    <text class="mono msg1" x="500" y="32" text-anchor="middle">NOT EVERY CASE IS CLOSED.  SOME QUESTIONS REMAIN.</text>
+    <text class="mono msg2" x="500" y="32" text-anchor="middle">THE NEXT CLUE IS HIDING IN PLAIN SIGHT.</text>
+    <text class="mono msg3" x="500" y="32" text-anchor="middle">CASE STATUS: INVESTIGATION CONTINUES...</text>
+    <rect x="0.75" y="0.75" width="998.5" height="52.5" rx="10" fill="none" stroke="#BE647B" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>

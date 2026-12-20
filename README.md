@@ -1,36 +1,29 @@
 <!-- =========================================================
      PROJECT CONAN | CLASSIFIED INVESTIGATION ARCHIVE
-     GitHub profile: conan-labs-2099
-     Practice & Experimental Sandbox Account
+     Beika District // Special Case File Repository
      ========================================================= -->
 
 <div align="center">
 
-<!-- CUSTOM ANIMATED DOSSIER HEADER (glasses glint + scan beam + keyhole) -->
+<!-- KEEP BANNER EXACTLY AS IS -->
 <img width="100%" src="./assets/header.svg" alt="事件記録 — Classified Investigation Archive" />
 
-<br/><br/>
+<!-- COMPACT DARK ANIMATED TICKER (replaces faint/tall typing SVG) -->
+<img width="100%" src="./assets/ticker.svg" alt="Live Investigation Status" />
 
-<!-- ANIMATED TYPEWRITER STATUS -->
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=15&duration=2800&pause=1100&color=E5A8BA&center=true&vCenter=true&width=680&lines=METROPOLITAN+INVESTIGATION+RECORD;FILE+NO.+001+-+SUBJECT%3A+CONAN;MODE%3A+PRACTICE+SANDBOX+%2F%2F+EXPERIMENTS+ONLY;ACCESS+LEVEL%3A+RESTRICTED;THE+INVESTIGATION+IS+STILL+ONGOING..." alt="Typing Status" />
-
-<br/><br/>
+<br/>
 
 <!-- CLASSIFICATION BADGES -->
 <img src="https://img.shields.io/badge/CLASSIFICATION-極秘-751D36?style=for-the-badge&labelColor=0E1019" alt="Classification" />
 <img src="https://img.shields.io/badge/CASE_STATUS-ONGOING-8B263D?style=for-the-badge&labelColor=0E1019" alt="Case Status" />
-<img src="https://img.shields.io/badge/ENVIRONMENT-SANDBOX_LAB-4A2136?style=for-the-badge&labelColor=0E1019" alt="Environment" />
-<img src="https://komarev.com/ghpvc/?username=conan-labs-2099&style=for-the-badge&color=70263C&label=RECORD+ACCESS" alt="Profile Views" />
+<img src="https://img.shields.io/badge/AGENCY-MOURI_DETECTIVE-4A2136?style=for-the-badge&labelColor=0E1019" alt="Agency" />
+<img src="https://komarev.com/ghpvc/?username=conan-labs-2099&style=for-the-badge&color=70263C&labelColor=0E1019&label=RECORD+ACCESS" alt="Profile Views" />
 
 </div>
-
-<br/>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
-
-<br/>
 
 <!-- CASE IDENTIFICATION -->
 <table width="100%">
@@ -47,7 +40,7 @@
 
 <br/>
 
-<sub>探偵 · DETECTIVE · LAB UNIT 02</sub>
+<sub>探偵 · DETECTIVE · BEIKA WARD</sub>
 
 </td>
 
@@ -55,121 +48,123 @@
 
 ### 事件ファイル // CASE FILE Nº 001
 
-**SUBJECT IDENTIFICATION: `CONAN-LABS-2099`**
+**SUBJECT IDENTIFICATION: `EDOGAWA CONAN`**
 
-A second desk. A quiet lab. A case with no deadline.
+A body trapped in time. A mind that never stopped searching.
 
-This archive is where I **practice, break things, test ideas, and chase down bugs** purely for fun.
+A secret archive dedicated to impossible murders, coded messages, and shadows moving behind the curtains of Beika Town.
 
 <br/>
 
 | INVESTIGATION DATA | RECORD |
 |:---|:---|
-| **Investigator** | 江戸川 コナン |
-| **Codename** | `CONAN` |
-| **Division** | Practice & Experimental Sandbox |
+| **Investigator** | 江戸川 コナン *(Alias: Shinichi Kudo)* |
+| **Base of Operations** | Mouri Detective Agency, Beika 5-Chome |
 | **Classification** | `CONFIDENTIAL // 極秘` |
+| **Primary Substance** | `APTX-4869` *(Under Analysis)* |
 | **Current Status** | 調査中 · Ongoing |
-| **Objective** | 真実を明らかにする *(Learn by building)* |
+| **Objective** | 真実を明らかにする *(One Truth Prevails)* |
 
 </td>
 </tr>
 </table>
 
-<br/>
-
 <div align="center">
-  <!-- CUSTOM ANIMATED KEYHOLE QUOTE BANNER -->
   <img width="100%" src="./assets/truth-banner.svg" alt="真実はいつもひとつ！ — One Truth Prevails." />
 </div>
 
-<br/>
+---
 
 <!-- SECTION 01 -->
 ## 01. 捜査概要 // INVESTIGATION OVERVIEW
 
 > **"There is no perfect crime. Only evidence that hasn't been discovered."**
 
-Not every mystery is solved by looking at what's obvious.
+Every locked room has a flaw. Every alibi leaves a seam. Every disguise slips for a single second.
 
-Some answers hide inside weird edge cases, half-broken prototypes, and late-night *"wait, what happens if I try this?"* experiments.
+The investigation begins the moment someone says *"there's no other explanation."*
 
-This account is my **playground** — zero pressure, pure curiosity, and plenty of trial and error.
-
-`OBSERVE` → `BREAK` → `ANALYZE` → `DEDUCE` → `VERIFY`
-
-<br/>
+`OBSERVE` → `QUESTION` → `DEDUCE` → `CORNER` → `REVEAL`
 
 <details>
 <summary><b>閲覧記録 // INVESTIGATOR'S NOTES</b></summary>
 
 <br/>
 
-- Observe what others overlook.
-- Build small things just to see how they tick.
-- Follow the stack trace, not assumptions.
-- Never settle for *"it works, don't touch it."*
-- Every failed attempt leaves behind another clue.
+- The culprit almost always returns to explain away a mistake nobody asked about.
+- Notice what is *missing* from the room, not just what is inside it.
+- Motive explains *why*. Evidence explains *how*.
+- When the impossible is eliminated, whatever remains — however strange — is the truth.
 
 </details>
-
-<br/>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
-
-<br/>
 
 <!-- SECTION 02 -->
 ## 02. 事件記録 // CASE ARCHIVE
 
-> **CASE LOG 001 — THE SANDBOX**
+> **CASE LOG 001 — OPEN DOSSIER**
 >
-> **FILE STATUS:** `ACTIVE`
->
-> Independent experiments, weekend prototypes, practice drills, and unsolved ideas live here.
+> Selected records from the Beika District Special Archive. Clearance level verified.
 
-<br/>
-
-### 証拠保管庫 // EVIDENCE LOCKER
-
-| REF | EVIDENCE TYPE | DESCRIPTION | STATUS |
+| FILE | CASE TITLE | LEAD | STATUS |
 |:---|:---|:---|:---|
-| `EV-001` | **Experiments** | Quick sandboxes & fun one-offs | `ARCHIVED` |
-| `EV-002` | **Prototypes** | Half-built concepts & UI tests | `DOCUMENTED` |
-| `EV-003` | **Practice Drills** | Daily reps, scripts & katas | `ONGOING` |
-| `EV-004` | **Unsolved Cases** | Ideas still waiting for a clue | `OPEN` |
+| `CF-001` | **Moonlight Sonata Murder** | Tsukikage Island · Piano Cipher | `CLOSED` |
+| `CF-002` | **Tropical Land Incident** | Black Men · `APTX-4869` | `OPEN` |
+| `CF-003` | **The Vermouth Secret** | Rotten Apple · Double Identity | `CLASSIFIED` |
+| `CF-004` | **Midnight Crow — Kaitou Kid** | Heist Notice · Calling Card | `ACTIVE` |
+| `CF-005` | **Karasuma Renya Dossier** | Golden Manor · `ASACA / RUM` | `極秘` |
+
+<details>
+<summary><b>FILE CF-001 — Moonlight Sonata Transcript</b></summary>
 
 <br/>
 
-<div align="center">
+*A sheet of music left behind on a burning island. The melody wasn't a song — it was a confession written in notes.*
 
-<a href="https://github.com/conan-labs-2099?tab=repositories">
-  <img src="https://img.shields.io/badge/OPEN%20THE%20CASE%20ARCHIVE-18151F?style=for-the-badge&logo=github&logoColor=E5A8BA" alt="Open Case Archive" />
-</a>
+**"Thank you, little detective."**
 
-</div>
+</details>
+
+<details>
+<summary><b>FILE CF-002 — APTX-4869 Lab Memo (Shiho Miyano)</b></summary>
 
 <br/>
+
+*Compound intended to induce apoptosis without leaving a forensic trace. One confirmed anomaly in live trial records: cellular regression rather than termination.*
+
+**Cross-reference:** `Subject #1 — Shinichi Kudo (Missing)`
+
+</details>
+
+<details>
+<summary><b>FILE CF-005 — Intercepted Message: `P T O N`</b></summary>
+
+<br/>
+
+*Fragmented message left at the crime scene seventeen years ago. Rearranged letters point directly toward the syndicate's second-in-command.*
+
+**Status:** `DECRYPTION ONGOING`
+
+</details>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
 
-<br/>
-
 <!-- SECTION 03 -->
 ## 03. 推理記録 // DEDUCTION LOG
 
-*The smallest detail can change the entire investigation.*
+*The smallest detail can overturn an entire case.*
 
 <details>
 <summary><b>DEDUCTION 001 — Observation</b></summary>
 
 <br/>
 
-The truth is rarely found by accepting the first explanation. Look closer — read the docs, check the logs, reproduce the bug.
+People see what they expect to see. A detective looks twice at the thing everyone else walked right past.
 
 </details>
 
@@ -178,96 +173,85 @@ The truth is rarely found by accepting the first explanation. Look closer — re
 
 <br/>
 
-An assumption is not evidence. Every conclusion deserves a reproducible test.
+A hunch starts the chase. Physical evidence ends it.
 
 </details>
 
 <details>
-<summary><b>DEDUCTION 003 — Reasoning</b></summary>
+<summary><b>DEDUCTION 003 — Trick & Mechanism</b></summary>
 
 <br/>
 
-Complicated systems become obvious once you split them into tiny pieces. The answer usually hides in the seam between them.
+No matter how clever the illusion, gravity, time, and human habit always leave a receipt.
 
 </details>
 
 <details>
-<summary><b>DEDUCTION 004 — Conclusion</b></summary>
+<summary><b>DEDUCTION 004 — One Truth</b></summary>
 
 <br/>
 
-Never stop at a guess when the truth can be proven.
+There are a hundred lies to cover one crime, but only one truth that explains every clue.
 
 </details>
-
-<br/>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
-
-<br/>
 
 <!-- SECTION 04 -->
 ## 04. 捜査状況 // INVESTIGATION STATUS
 
 <div align="center">
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=conan-labs-2099&bg_color=0D1117&color=C5A6B5&line=90405C&point=E5A8BA&area=true&hide_border=true&custom_title=INVESTIGATION%20TIMELINE" alt="Activity Graph" />
+<!-- CUSTOM ANIMATED CASE TIMELINE (replaces broken Activity Graph) -->
+<img width="100%" src="./assets/case-timeline.svg" alt="Investigation Timeline" />
 
 <br/><br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=conan-labs-2099&show_icons=true&theme=transparent&hide_border=true&title_color=E5A8BA&icon_color=BE647B&text_color=C5C5D0&bg_color=0D1117" alt="GitHub Stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=conan-labs-2099&layout=compact&theme=transparent&hide_border=true&title_color=E5A8BA&text_color=C5C5D0&bg_color=0D1117" alt="Top Languages" />
+<!-- CUSTOM BALANCED GADGET & RADAR PANEL (replaces mismatched GitHub stats) -->
+<img width="100%" src="./assets/suspect-radar.svg" alt="Agasa Lab Gadgets and Black Organization Radar" />
 
 </div>
-
-<br/>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
-
-<br/>
 
 <!-- SECTION 05 -->
 ## 05. 足跡 // THE TRAIL
 
-*Every investigation leaves a trail.*
+*Every investigation leaves a thread.*
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/conan-labs-2099/conan-labs-2099/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution trail" />
+<!-- CUSTOM ANIMATED RED-STRING EVIDENCE BOARD (replaces broken snake trail) -->
+<img width="100%" src="./assets/evidence-trail.svg" alt="Evidence Connection Board" />
 
 </div>
-
-<br/>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
-
-<br/>
 
 <!-- SECTION 06 -->
 ## 06. 未解決事件 // UNSOLVED CASES
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=15&duration=3200&pause=1400&color=C78A9F&center=true&vCenter=true&width=650&lines=NOT+EVERY+CASE+IS+CLOSED.;SOME+QUESTIONS+REMAIN+UNANSWERED.;THE+NEXT+CLUE+IS+YET+TO+BE+FOUND.;CASE+STATUS%3A+INVESTIGATION+CONTINUES." alt="Unsolved Cases" />
+<!-- COMPACT DARK ANIMATED CLOSING TICKER -->
+<img width="100%" src="./assets/unsolved-ticker.svg" alt="Unsolved Cases" />
 
 <br/><br/>
 
-The archive is never truly complete.
+*The archive is never truly closed.*
 
-There are always new questions, weird side quests, and unexplored ideas.
+*Somewhere in the rain, a phone booth rings, a calling card drifts down, and another mystery begins.*
 
-<br/><br/>
+<br/>
 
-<!-- CUSTOM ANIMATED CLOSING WAVE FOOTER -->
 <img width="100%" src="./assets/footer.svg" alt="End of Record — Conan Labs 2099" />
 
 </div>
 
 <!-- END OF CLASSIFIED RECORD -->
-
