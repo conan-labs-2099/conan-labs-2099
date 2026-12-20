@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 156" width="1000" height="156">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#8B263D" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#281424" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#080A12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE647B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5A8BA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BE647B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1000" height="156" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .jp {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", sans-serif;
+      font-weight: 800;
+      letter-spacing: 5px;
+      fill: #F2EFF4;
+    }
+    .en {
+      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
+      font-weight: 600;
+      letter-spacing: 6px;
+      fill: #E5A8BA;
+      font-size: 13px;
+    }
+    .sub {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-style: italic;
+      fill: #9F99AE;
+      font-size: 12px;
+      letter-spacing: 0.4px;
+    }
+    .ring-a {
+      transform-origin: 500px 78px;
+      animation: rotA 24s linear infinite;
+    }
+    .ring-b {
+      transform-origin: 500px 78px;
+      animation: rotB 32s linear infinite;
+    }
+    .glow {
+      animation: glowPulse 4.5s ease-in-out infinite;
+    }
+    @keyframes rotA {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes rotB {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="156" fill="#0B0C15"/>
+    <ellipse class="glow" cx="500" cy="78" rx="420" ry="96" fill="url(#spot)"/>
+
+    <!-- Rotating crosshair rings -->
+    <g class="ring-a" fill="none" stroke="#BE647B" stroke-opacity="0.22">
+      <circle cx="500" cy="78" r="56" stroke-dasharray="14 10" stroke-width="1.2"/>
+    </g>
+    <g class="ring-b" fill="none" stroke="#E5A8BA" stroke-opacity="0.14">
+      <circle cx="500" cy="78" r="68" stroke-dasharray="3 10" stroke-width="1"/>
+    </g>
+
+    <!-- Keyhole outline behind quote -->
+    <g transform="translate(476, 26)" fill="none" stroke="#E5A8BA" stroke-opacity="0.16" stroke-width="1.4">
+      <circle cx="24" cy="24" r="20"/>
+      <path d="M 14 41 L 6 88 L 42 88 L 34 41 Z"/>
+    </g>
+
+    <!-- Quote text -->
+    <text x="500" y="68" class="jp" font-size="30" text-anchor="middle">「真実はいつもひとつ！」</text>
+    <rect x="330" y="84" width="340" height="1.5" fill="url(#ruleGrad)"/>
+    <text x="500" y="108" class="en" text-anchor="middle">ONE TRUTH PREVAILS.</text>
+    <text x="500" y="132" class="sub" text-anchor="middle">Looks like a child. Thinks like a detective. Always experimenting.</text>
+
+    <rect x="0.75" y="0.75" width="998.5" height="154.5" rx="12" fill="none" stroke="#BE647B" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>
+

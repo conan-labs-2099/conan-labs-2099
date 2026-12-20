@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28">
+  <defs>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE647B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F0B6C6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#BE647B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#24121F" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#4A2136" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#7A314C" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#4A2136" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#24121F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .scanner {
+      animation: move 4.6s ease-in-out infinite;
+    }
+    .diamond {
+      transform-origin: 500px 14px;
+      animation: pulse 2.6s ease-in-out infinite;
+    }
+    @keyframes move {
+      0% { transform: translateX(-220px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(1000px); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1) rotate(45deg); opacity: 0.65; }
+      50% { transform: scale(1.28) rotate(45deg); opacity: 1; }
+    }
+  </style>
+
+  <rect x="0" y="13.2" width="1000" height="1.6" fill="url(#baseLine)"/>
+  <rect class="scanner" x="0" y="12.5" width="220" height="3" rx="1.5" fill="url(#sweep)"/>
+  <rect class="diamond" x="495.5" y="9.5" width="9" height="9" fill="#0D0F18" stroke="#E5A8BA" stroke-width="1.6"/>
+</svg>
+

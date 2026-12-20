@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#431D31" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#221527" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#080A12" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#751D36" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#BE647B" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#171526" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1000" height="150" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", sans-serif;
+      font-weight: 700;
+      letter-spacing: 5px;
+      fill: #EFEAF2;
+      font-size: 20px;
+    }
+    .meta {
+      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
+      letter-spacing: 2.5px;
+      fill: #C78A9F;
+      font-size: 11px;
+    }
+    .beacon {
+      animation: beaconPulse 2s ease-in-out infinite;
+    }
+    .rise-1 { animation: rise 5.5s ease-in infinite; }
+    .rise-2 { animation: rise 7s ease-in infinite 1.4s; }
+    .rise-3 { animation: rise 6.2s ease-in infinite 2.8s; }
+    @keyframes beaconPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes rise {
+      0% { transform: translateY(20px); opacity: 0; }
+      30% { opacity: 0.7; }
+      100% { transform: translateY(-70px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1000" height="150" fill="#080A12"/>
+
+    <!-- Animated undulating waves -->
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,74 Q250,42 500,74 T1000,74 L1000,150 L0,150 Z;
+                M0,62 Q250,92 500,62 T1000,62 L1000,150 L0,150 Z;
+                M0,74 Q250,42 500,74 T1000,74 L1000,150 L0,150 Z"/>
+    </path>
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,92 Q250,118 500,92 T1000,92 L1000,150 L0,150 Z;
+                M0,104 Q250,76 500,104 T1000,104 L1000,150 L0,150 Z;
+                M0,92 Q250,118 500,92 T1000,92 L1000,150 L0,150 Z"/>
+    </path>
+
+    <!-- Drifting particles -->
+    <circle class="rise-1" cx="220" cy="120" r="1.5" fill="#E5A8BA"/>
+    <circle class="rise-2" cx="480" cy="130" r="1.2" fill="#F2EFF4"/>
+    <circle class="rise-3" cx="760" cy="125" r="1.6" fill="#E5A8BA"/>
+
+    <!-- Closing stamp -->
+    <text x="500" y="54" class="title" text-anchor="middle">名探偵コナン</text>
+    <circle class="beacon" cx="372" cy="76" r="3.5" fill="#E04868">
+      <animate attributeName="r" values="3.5;5;3.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="504" y="80" class="meta" text-anchor="middle">CASE OPEN · UNTIL THE NEXT MYSTERY</text>
+    <text x="500" y="128" class="meta" text-anchor="middle" fill="#9F99AE">FILE Nº 001  ·  CONAN-LABS-2099  ·  END OF RECORD</text>
+
+    <rect x="0.75" y="0.75" width="998.5" height="148.5" rx="12" fill="none" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1.2"/>
+  </g>
+</svg>
