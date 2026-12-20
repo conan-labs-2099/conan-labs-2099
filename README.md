@@ -26,48 +26,9 @@
 </div>
 
 <!-- CASE IDENTIFICATION -->
-<table width="100%">
-<tr>
-<td width="33%" align="center" valign="middle">
-
-<img src="https://github.com/conan-labs-2099.png" width="175" alt="Conan profile portrait" style="border-radius: 12px;" />
-
-<br/><br/>
-
-**江戸川 コナン**
-
-*EDOGAWA CONAN*
-
-<br/>
-
-<sub>探偵 · DETECTIVE · BEIKA WARD</sub>
-
-</td>
-
-<td width="67%" valign="middle">
-
-### 事件ファイル // CASE FILE Nº 001
-
-**SUBJECT IDENTIFICATION: `EDOGAWA CONAN`**
-
-A body trapped in time. A mind that never stopped searching.
-
-A secret archive dedicated to impossible murders, coded messages, and shadows moving behind the curtains of Beika Town.
-
-<br/>
-
-| INVESTIGATION DATA | RECORD |
-|:---|:---|
-| **Investigator** | 江戸川 コナン *(Alias: Shinichi Kudo)* |
-| **Base of Operations** | Mouri Detective Agency, Beika 5-Chome |
-| **Classification** | `CONFIDENTIAL // 極秘` |
-| **Primary Substance** | `APTX-4869` *(Under Analysis)* |
-| **Current Status** | 調査中 · Ongoing |
-| **Objective** | 真実を明らかにする *(One Truth Prevails)* |
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img width="100%" src="./assets/case-file-card.svg" alt="事件ファイル // Case File Nº 001 — Edogawa Conan" />
+</div>
 
 <div align="center">
   <img width="100%" src="./assets/truth-banner.svg" alt="真実はいつもひとつ！ — One Truth Prevails." />
