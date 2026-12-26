@@ -19,114 +19,83 @@
   </defs>
 
   <style>
-    .title {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 3px;
-      fill: #E5A8BA;
-    }
-    .meta {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 10.5px;
-      letter-spacing: 1.5px;
-      fill: #9F99AE;
-    }
-    .label {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 10px;
-      letter-spacing: 1px;
-      fill: #D5C8D4;
-    }
-    .draw-line {
-      stroke-dasharray: 1200;
-      stroke-dashoffset: 1200;
-      animation: draw 3.8s ease-out forwards infinite;
-    }
-    .scan-bar {
-      animation: sweep 6s linear infinite;
-    }
-    .ping {
-      animation: ping 2.4s ease-out infinite;
-    }
+    .title { font-family: "Courier New", Consolas, monospace; font-size: 13px; font-weight: 700; letter-spacing: 3px; fill: #E5A8BA; }
+    .meta { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; letter-spacing: 1.5px; fill: #C4BACD; }
+    .label { font-family: "Courier New", Consolas, monospace; font-size: 9.2px; letter-spacing: 0.6px; fill: #EFE6EE; }
+    .year { font-family: "Courier New", Consolas, monospace; font-size: 9px; fill: #E5A8BA; }
+    .draw-line { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: draw 4.2s ease-out forwards infinite; }
+    .scan-bar { animation: sweep 6s linear infinite; }
+    .ping { animation: ping 2.4s ease-out infinite; }
     .ping2 { animation: ping 2.4s ease-out infinite 0.5s; }
     .ping3 { animation: ping 2.4s ease-out infinite 1s; }
-    .ping4 { animation: ping 2.4s ease-out infinite 1.5s; }
-    @keyframes draw {
-      0% { stroke-dashoffset: 1200; }
-      45%, 88% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -1200; }
-    }
-    @keyframes sweep {
-      0% { transform: translateX(-80px); opacity: 0; }
-      15% { opacity: 1; }
-      85% { opacity: 1; }
-      100% { transform: translateX(980px); opacity: 0; }
-    }
-    @keyframes ping {
-      0% { opacity: 0.9; transform: scale(1); }
-      100% { opacity: 0; transform: scale(2.8); }
-    }
+    @keyframes draw { 0% { stroke-dashoffset: 1200; } 45%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1200; } }
+    @keyframes sweep { 0% { transform: translateX(-80px); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(980px); opacity: 0; } }
+    @keyframes ping { 0% { opacity: 0.9; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); } }
   </style>
 
   <g clip-path="url(#card)">
     <rect width="1000" height="240" fill="url(#panelBg)"/>
 
-    <!-- Title row -->
-    <text x="34" y="34" class="title">INVESTIGATION TIMELINE // 捜査履歴</text>
-    <text x="966" y="34" class="meta" text-anchor="end">SIGNAL: HIGH · TRACKING ACTIVE</text>
+    <text x="34" y="34" class="title">HISTORICAL HOMICIDE TIMELINE // 1888–2000</text>
+    <text x="966" y="34" class="meta" text-anchor="end">8 UNSOLVED FILES · GLOBAL</text>
     <line x1="34" y1="48" x2="966" y2="48" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
 
-    <!-- Horizontal grid lines -->
     <g stroke="#BE647B" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6">
-      <line x1="56" y1="78" x2="956" y2="78"/>
-      <line x1="56" y1="118" x2="956" y2="118"/>
-      <line x1="56" y1="158" x2="956" y2="158"/>
-      <line x1="56" y1="194" x2="956" y2="194"/>
+      <line x1="62" y1="76" x2="956" y2="76"/>
+      <line x1="62" y1="114" x2="956" y2="114"/>
+      <line x1="62" y1="152" x2="956" y2="152"/>
+      <line x1="62" y1="188" x2="956" y2="188"/>
     </g>
 
-    <!-- Y-axis threat labels -->
-    <text x="48" y="82" class="meta" text-anchor="end">MAX</text>
-    <text x="48" y="122" class="meta" text-anchor="end">HIGH</text>
-    <text x="48" y="162" class="meta" text-anchor="end">MID</text>
-    <text x="48" y="198" class="meta" text-anchor="end">LOW</text>
+    <text x="54" y="80" class="meta" text-anchor="end">PEAK</text>
+    <text x="54" y="118" class="meta" text-anchor="end">HIGH</text>
+    <text x="54" y="156" class="meta" text-anchor="end">OPEN</text>
+    <text x="54" y="192" class="meta" text-anchor="end">COLD</text>
 
-    <!-- Area fill under timeline curve -->
-    <path d="M 70 172 L 195 142 L 325 156 L 455 96 L 585 128 L 715 84 L 845 108 L 940 72 L 940 194 L 70 194 Z" fill="url(#areaGrad)"/>
+    <path d="M 86 96 L 208 118 L 330 88 L 452 108 L 574 74 L 696 122 L 818 98 L 934 78 L 934 188 L 86 188 Z" fill="url(#areaGrad)"/>
+    <rect class="scan-bar" x="0" y="54" width="76" height="136" fill="url(#scanLine)"/>
 
-    <!-- Moving scan shimmer -->
-    <rect class="scan-bar" x="0" y="54" width="76" height="142" fill="url(#scanLine)"/>
+    <path class="draw-line" d="M 86 96 L 208 118 L 330 88 L 452 108 L 574 74 L 696 122 L 818 98 L 934 78"
+          fill="none" stroke="#E5A8BA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Timeline curve -->
-    <path class="draw-line" d="M 70 172 L 195 142 L 325 156 L 455 96 L 585 128 L 715 84 L 845 108 L 940 72"
-          fill="none" stroke="#E5A8BA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-    <!-- Case nodes with pulses -->
     <g fill="#E5A8BA">
-      <circle cx="70" cy="172" r="4"/>
-      <circle cx="195" cy="142" r="4.5"/>
-      <circle cx="325" cy="156" r="4"/>
-      <circle cx="455" cy="96" r="5"/>
-      <circle cx="585" cy="128" r="4.5"/>
-      <circle cx="715" cy="84" r="5"/>
-      <circle cx="845" cy="108" r="4.5"/>
-      <circle cx="940" cy="72" r="5.5" fill="#FF6B8A"/>
+      <circle cx="86" cy="96" r="4.5"/>
+      <circle cx="208" cy="118" r="4.5"/>
+      <circle cx="330" cy="88" r="5"/>
+      <circle cx="452" cy="108" r="4.5"/>
+      <circle cx="574" cy="74" r="5.5" fill="#FF6B8A"/>
+      <circle cx="696" cy="122" r="4.5"/>
+      <circle cx="818" cy="98" r="4.5"/>
+      <circle cx="934" cy="78" r="5.5" fill="#FF6B8A"/>
     </g>
 
-    <!-- Animated pulse halos on key peaks -->
-    <circle cx="455" cy="96" r="5" fill="none" stroke="#E5A8BA" stroke-width="1.4" style="transform-origin:455px 96px;" class="ping"/>
-    <circle cx="715" cy="84" r="5" fill="none" stroke="#E5A8BA" stroke-width="1.4" style="transform-origin:715px 84px;" class="ping2"/>
-    <circle cx="940" cy="72" r="5.5" fill="none" stroke="#FF6B8A" stroke-width="1.6" style="transform-origin:940px 72px;" class="ping3"/>
+    <circle cx="330" cy="88" r="5" fill="none" stroke="#E5A8BA" stroke-width="1.4" style="transform-origin:330px 88px;" class="ping"/>
+    <circle cx="574" cy="74" r="5.5" fill="none" stroke="#FF6B8A" stroke-width="1.6" style="transform-origin:574px 74px;" class="ping2"/>
+    <circle cx="934" cy="78" r="5.5" fill="none" stroke="#FF6B8A" stroke-width="1.6" style="transform-origin:934px 78px;" class="ping3"/>
 
-    <!-- X-axis case arc labels -->
-    <text x="70" y="216" class="label" text-anchor="middle">MOONLIGHT</text>
-    <text x="195" y="216" class="label" text-anchor="middle">APTX-4869</text>
-    <text x="325" y="216" class="label" text-anchor="middle">VERMOUTH</text>
-    <text x="455" y="216" class="label" text-anchor="middle">BLACK IMPACT</text>
-    <text x="585" y="216" class="label" text-anchor="middle">KIR ARC</text>
-    <text x="715" y="216" class="label" text-anchor="middle">SCARLET</text>
-    <text x="845" y="216" class="label" text-anchor="middle">RUM</text>
-    <text x="940" y="216" class="label" text-anchor="middle" fill="#FF9EB3">NOW</text>
+    <text x="86" y="206" class="year" text-anchor="middle">1888</text>
+    <text x="86" y="220" class="label" text-anchor="middle">RIPPER</text>
+
+    <text x="208" y="206" class="year" text-anchor="middle">1922</text>
+    <text x="208" y="220" class="label" text-anchor="middle">HINTERKAIFECK</text>
+
+    <text x="330" y="206" class="year" text-anchor="middle">1947</text>
+    <text x="330" y="220" class="label" text-anchor="middle">BLACK DAHLIA</text>
+
+    <text x="452" y="206" class="year" text-anchor="middle">1968</text>
+    <text x="452" y="220" class="label" text-anchor="middle">FLORENCE</text>
+
+    <text x="574" y="206" class="year" text-anchor="middle">1969</text>
+    <text x="574" y="220" class="label" text-anchor="middle">ZODIAC</text>
+
+    <text x="696" y="206" class="year" text-anchor="middle">1982</text>
+    <text x="696" y="220" class="label" text-anchor="middle">TYLENOL</text>
+
+    <text x="818" y="206" class="year" text-anchor="middle">1996</text>
+    <text x="818" y="220" class="label" text-anchor="middle">JONBENET</text>
+
+    <text x="934" y="206" class="year" text-anchor="middle">2000</text>
+    <text x="934" y="220" class="label" text-anchor="middle" fill="#FF9EB3">SETAGAYA</text>
 
     <rect x="0.75" y="0.75" width="998.5" height="238.5" rx="14" fill="none" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1.2"/>
   </g>

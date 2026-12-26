@@ -21,93 +21,59 @@
   </defs>
 
   <style>
-    .hdr {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      fill: #E5A8BA;
-    }
-    .lbl {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 11.5px;
-      letter-spacing: 0.8px;
-      fill: #DDD2DC;
-    }
-    .val {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 11px;
-      fill: #BE96A6;
-    }
-    .sweep {
-      transform-origin: 784px 144px;
-      animation: rot 4.8s linear infinite;
-    }
+    .hdr { font-family: "Courier New", Consolas, monospace; font-size: 12.5px; font-weight: 700; letter-spacing: 2.2px; fill: #F4C0D0; }
+    .lbl { font-family: "Courier New", Consolas, monospace; font-size: 11.5px; letter-spacing: 0.6px; fill: #FFFFFF; }
+    .val { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #E6BAC9; }
+    .sweep { transform-origin: 784px 144px; animation: rot 4.8s linear infinite; }
     .blip1 { animation: blip 4.8s ease-in-out infinite 0.4s; }
     .blip2 { animation: blip 4.8s ease-in-out infinite 1.7s; }
     .blip3 { animation: blip 4.8s ease-in-out infinite 2.8s; }
     .blip4 { animation: blip 4.8s ease-in-out infinite 3.9s; }
     .bar-glow { animation: barPulse 3.6s ease-in-out infinite; }
-    @keyframes rot {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes blip {
-      0%, 100% { opacity: 0.25; }
-      18% { opacity: 1; }
-      55% { opacity: 0.4; }
-    }
-    @keyframes barPulse {
-      0%, 100% { opacity: 0.82; }
-      50% { opacity: 1; }
-    }
+    @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes blip { 0%, 100% { opacity: 0.3; } 18% { opacity: 1; } 55% { opacity: 0.5; } }
+    @keyframes barPulse { 0%, 100% { opacity: 0.84; } 50% { opacity: 1; } }
   </style>
 
-  <!-- LEFT PANEL: AGASA GADGET INVENTORY -->
+  <!-- LEFT PANEL -->
   <g clip-path="url(#leftClip)">
     <rect x="0" y="0" width="548" height="256" fill="url(#bg)"/>
-    <text x="28" y="34" class="hdr">AGASA LAB // GADGET READINESS</text>
-    <text x="520" y="34" class="val" text-anchor="end">STATUS: ARMED</text>
+    <text x="28" y="34" class="hdr">FORENSIC ARCHIVE // CASE METRICS</text>
+    <text x="520" y="34" class="val" text-anchor="end">UNSOLVED</text>
     <line x1="28" y1="48" x2="520" y2="48" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
 
-    <!-- Row 1 -->
-    <text x="28" y="80" class="lbl">Bow-Tie Voice Changer</text>
-    <text x="520" y="80" class="val" text-anchor="end">98%</text>
+    <text x="28" y="80" class="lbl">DNA / Fingerprint Profiles Logged</text>
+    <text x="520" y="80" class="val" text-anchor="end">88%</text>
     <rect x="28" y="88" width="492" height="8" rx="4" fill="#211826"/>
-    <rect class="bar-glow" x="28" y="88" width="482" height="8" rx="4" fill="url(#barFill)"/>
+    <rect class="bar-glow" x="28" y="88" width="433" height="8" rx="4" fill="url(#barFill)"/>
 
-    <!-- Row 2 -->
-    <text x="28" y="118" class="lbl">Stun-Gun Wristwatch</text>
-    <text x="520" y="118" class="val" text-anchor="end">100%</text>
+    <text x="28" y="118" class="lbl">Unmatched Ballistics &amp; Ciphers</text>
+    <text x="520" y="118" class="val" text-anchor="end">92%</text>
     <rect x="28" y="126" width="492" height="8" rx="4" fill="#211826"/>
-    <rect class="bar-glow" x="28" y="126" width="492" height="8" rx="4" fill="url(#barFill)"/>
+    <rect class="bar-glow" x="28" y="126" width="452" height="8" rx="4" fill="url(#barFill)"/>
 
-    <!-- Row 3 -->
-    <text x="28" y="156" class="lbl">Power-Enhancing Kick Shoes</text>
-    <text x="520" y="156" class="val" text-anchor="end">94%</text>
+    <text x="28" y="156" class="lbl">Open Official Police Dossiers</text>
+    <text x="520" y="156" class="val" text-anchor="end">100%</text>
     <rect x="28" y="164" width="492" height="8" rx="4" fill="#211826"/>
-    <rect class="bar-glow" x="28" y="164" width="462" height="8" rx="4" fill="url(#barFill)"/>
+    <rect class="bar-glow" x="28" y="164" width="492" height="8" rx="4" fill="url(#barFill)"/>
 
-    <!-- Row 4 -->
-    <text x="28" y="194" class="lbl">Criminal Tracking Glasses</text>
-    <text x="520" y="194" class="val" text-anchor="end">91%</text>
+    <text x="28" y="194" class="lbl">Verified Convictions Secured</text>
+    <text x="520" y="194" class="val" text-anchor="end">0%</text>
     <rect x="28" y="202" width="492" height="8" rx="4" fill="#211826"/>
-    <rect class="bar-glow" x="28" y="202" width="448" height="8" rx="4" fill="url(#barFill)"/>
+    <rect x="28" y="202" width="6" height="8" rx="3" fill="#FF5A79"/>
 
-    <!-- Footer note -->
-    <text x="28" y="236" class="val" fill="#8B7D92">DB BADGE FREQ: 24.7 MHz  ·  SOLVED FILES: 1,000+</text>
+    <text x="28" y="236" class="val" fill="#C4BACD">SPAN: 1888–2000 · OLDEST: 138 YRS OPEN</text>
 
     <rect x="0.75" y="0.75" width="546.5" height="254.5" rx="14" fill="none" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1.2"/>
   </g>
 
-  <!-- RIGHT PANEL: BLACK ORGANIZATION RADAR -->
+  <!-- RIGHT PANEL -->
   <g clip-path="url(#rightClip)">
     <rect x="568" y="0" width="432" height="256" fill="url(#bg)"/>
-    <text x="596" y="34" class="hdr">BLACK ORG. RADAR</text>
-    <text x="972" y="34" class="val" text-anchor="end" fill="#FF7C98">SCANNING</text>
+    <text x="596" y="34" class="hdr">GLOBAL HOMICIDE RADAR</text>
+    <text x="972" y="34" class="val" text-anchor="end" fill="#FF7C98">ACTIVE</text>
     <line x1="596" y1="48" x2="972" y2="48" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
 
-    <!-- Radar rings -->
     <g fill="none" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1">
       <circle cx="784" cy="144" r="78"/>
       <circle cx="784" cy="144" r="52"/>
@@ -116,29 +82,31 @@
       <line x1="784" y1="60" x2="784" y2="228"/>
     </g>
 
-    <!-- Rotating radar cone -->
     <g class="sweep">
       <path d="M 784 144 L 784 66 A 78 78 0 0 1 852 105 Z" fill="url(#radarSweep)"/>
       <line x1="784" y1="144" x2="784" y2="66" stroke="#E5A8BA" stroke-width="1.8" stroke-opacity="0.85"/>
     </g>
 
-    <!-- Target blips -->
     <g>
-      <circle class="blip1" cx="818" cy="108" r="4" fill="#FF5A79"/>
-      <text class="val blip1" x="826" y="106" fill="#FF9EB3">GIN</text>
+      <circle class="blip1" cx="814" cy="112" r="4" fill="#FF5A79"/>
+      <rect x="822" y="96" width="66" height="14" rx="3" fill="#0D0E18" stroke="#BE647B" stroke-opacity="0.45" stroke-width="0.7"/>
+      <text class="val" x="855" y="106" text-anchor="middle" fill="#FF9EB3">SETAGAYA</text>
 
       <circle class="blip2" cx="738" cy="126" r="3.5" fill="#E5A8BA"/>
-      <text class="val blip2" x="702" y="124" fill="#E5A8BA">VODKA</text>
+      <rect x="680" y="114" width="52" height="14" rx="3" fill="#0D0E18" stroke="#BE647B" stroke-opacity="0.45" stroke-width="0.7"/>
+      <text class="val" x="706" y="124" text-anchor="middle" fill="#E5A8BA">RIPPER</text>
 
       <circle class="blip3" cx="812" cy="182" r="4" fill="#FF5A79"/>
-      <text class="val blip3" x="820" y="186" fill="#FF9EB3">RUM</text>
+      <rect x="820" y="176" width="66" height="14" rx="3" fill="#0D0E18" stroke="#BE647B" stroke-opacity="0.45" stroke-width="0.7"/>
+      <text class="val" x="853" y="186" text-anchor="middle" fill="#FF9EB3">FLORENCE</text>
 
       <circle class="blip4" cx="754" cy="176" r="3.5" fill="#E5A8BA"/>
-      <text class="val blip4" x="688" y="182" fill="#E5A8BA">VERMOUTH</text>
+      <rect x="688" y="172" width="58" height="14" rx="3" fill="#0D0E18" stroke="#BE647B" stroke-opacity="0.45" stroke-width="0.7"/>
+      <text class="val" x="717" y="182" text-anchor="middle" fill="#E5A8BA">ZODIAC</text>
     </g>
 
     <circle cx="784" cy="144" r="3" fill="#F2EFF4"/>
-    <text x="784" y="240" class="val" text-anchor="middle" fill="#8B7D92">SECTOR: TOKYO · BEIKA</text>
+    <text x="784" y="240" class="val" text-anchor="middle" fill="#C4BACD">UK · DE · IT · USA · JAPAN</text>
 
     <rect x="568.75" y="0.75" width="430.5" height="254.5" rx="14" fill="none" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1.2"/>
   </g>

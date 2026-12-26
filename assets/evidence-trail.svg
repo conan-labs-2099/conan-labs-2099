@@ -13,52 +13,22 @@
   </defs>
 
   <style>
-    .hdr {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      fill: #E5A8BA;
-    }
-    .tag {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      fill: #F2EFF4;
-    }
-    .sub {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 9px;
-      fill: #B89DAA;
-    }
-    .thread {
-      stroke-dasharray: 220;
-      stroke-dashoffset: 220;
-      animation: connect 5s ease-in-out infinite;
-    }
-    .pin {
-      animation: pinPulse 2.6s ease-in-out infinite;
-    }
-    @keyframes connect {
-      0% { stroke-dashoffset: 220; opacity: 0.35; }
-      35%, 82% { stroke-dashoffset: 0; opacity: 0.92; }
-      100% { stroke-dashoffset: -220; opacity: 0.35; }
-    }
-    @keyframes pinPulse {
-      0%, 100% { opacity: 0.75; }
-      50% { opacity: 1; }
-    }
+    .hdr { font-family: "Courier New", Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 2.5px; fill: #F4C0D0; }
+    .tag { font-family: "Courier New", Consolas, monospace; font-size: 9.8px; font-weight: 700; letter-spacing: 0.7px; fill: #FFFFFF; }
+    .sub { font-family: "Courier New", Consolas, monospace; font-size: 8.6px; fill: #D5BAC7; }
+    .thread { stroke-dasharray: 220; stroke-dashoffset: 220; animation: connect 5s ease-in-out infinite; }
+    .pin { animation: pinPulse 2.6s ease-in-out infinite; }
+    @keyframes connect { 0% { stroke-dashoffset: 220; opacity: 0.35; } 35%, 82% { stroke-dashoffset: 0; opacity: 0.92; } 100% { stroke-dashoffset: -220; opacity: 0.35; } }
+    @keyframes pinPulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
   </style>
 
   <g clip-path="url(#clip)">
     <rect width="1000" height="184" fill="url(#bg)"/>
     <rect width="1000" height="184" fill="url(#dots)"/>
 
-    <text x="30" y="28" class="hdr">EVIDENCE CONNECTION BOARD // 証拠相関図</text>
-    <text x="970" y="28" class="sub" text-anchor="end">RED THREADS: ACTIVE</text>
+    <text x="30" y="28" class="hdr">UNSOLVED EVIDENCE BOARD // INFAMOUS ARTIFACTS</text>
+    <text x="970" y="28" class="sub" text-anchor="end">CHAIN: VERIFIED</text>
 
-    <!-- Animated red evidence threads -->
     <g fill="none" stroke="#C94262" stroke-width="1.8" stroke-linecap="round">
       <path class="thread" d="M 110 74 Q 185 110 270 116"/>
       <path class="thread" d="M 270 116 Q 350 86 435 72"/>
@@ -69,53 +39,46 @@
       <path d="M 435 72 Q 605 162 770 74" stroke-opacity="0.28" stroke-dasharray="4 5"/>
     </g>
 
-    <!-- Evidence cards -->
-    <!-- Card 1 -->
     <g transform="translate(46, 56)">
       <rect width="128" height="48" rx="6" fill="#13111E" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle class="pin" cx="64" cy="18" r="4" fill="#FF5A79"/>
-      <text x="64" y="34" class="tag" text-anchor="middle">01. BEIKA</text>
-      <text x="64" y="44" class="sub" text-anchor="middle">ORIGIN POINT</text>
+      <circle class="pin" cx="64" cy="17" r="4" fill="#FF5A79"/>
+      <text x="64" y="33" class="tag" text-anchor="middle">FROM HELL</text>
+      <text x="64" y="43" class="sub" text-anchor="middle">1888 · LETTER</text>
     </g>
 
-    <!-- Card 2 -->
     <g transform="translate(206, 98)">
       <rect width="128" height="48" rx="6" fill="#13111E" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle class="pin" cx="64" cy="18" r="4" fill="#FF5A79"/>
-      <text x="64" y="34" class="tag" text-anchor="middle">02. TROPICAL</text>
-      <text x="64" y="44" class="sub" text-anchor="middle">APTX INCIDENT</text>
+      <circle class="pin" cx="64" cy="17" r="4" fill="#FF5A79"/>
+      <text x="64" y="33" class="tag" text-anchor="middle">SNOW TRACKS</text>
+      <text x="64" y="43" class="sub" text-anchor="middle">1922 · ONE-WAY</text>
     </g>
 
-    <!-- Card 3 -->
     <g transform="translate(371, 54)">
       <rect width="128" height="48" rx="6" fill="#13111E" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle class="pin" cx="64" cy="18" r="4" fill="#FF5A79"/>
-      <text x="64" y="34" class="tag" text-anchor="middle">03. HAIBARA</text>
-      <text x="64" y="44" class="sub" text-anchor="middle">ANTIDOTE LAB</text>
+      <circle class="pin" cx="64" cy="17" r="4" fill="#FF5A79"/>
+      <text x="64" y="33" class="tag" text-anchor="middle">BERETTA .22</text>
+      <text x="64" y="43" class="sub" text-anchor="middle">1968 · FLORENCE</text>
     </g>
 
-    <!-- Card 4 -->
     <g transform="translate(541, 100)">
       <rect width="128" height="48" rx="6" fill="#13111E" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle class="pin" cx="64" cy="18" r="4" fill="#FF5A79"/>
-      <text x="64" y="34" class="tag" text-anchor="middle">04. BLACK ORG</text>
-      <text x="64" y="44" class="sub" text-anchor="middle">CODE: GIN/RUM</text>
+      <circle class="pin" cx="64" cy="17" r="4" fill="#FF5A79"/>
+      <text x="64" y="33" class="tag" text-anchor="middle">Z13 / Z32</text>
+      <text x="64" y="43" class="sub" text-anchor="middle">1969 · UNCRACKED</text>
     </g>
 
-    <!-- Card 5 -->
     <g transform="translate(706, 56)">
       <rect width="128" height="48" rx="6" fill="#13111E" stroke="#BE647B" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle class="pin" cx="64" cy="18" r="4" fill="#FF5A79"/>
-      <text x="64" y="34" class="tag" text-anchor="middle">05. KARASUMA</text>
-      <text x="64" y="44" class="sub" text-anchor="middle">GOLDEN MANOR</text>
+      <circle class="pin" cx="64" cy="17" r="4" fill="#FF5A79"/>
+      <text x="64" y="33" class="tag" text-anchor="middle">CODIS UM1</text>
+      <text x="64" y="43" class="sub" text-anchor="middle">1996 · $118,000</text>
     </g>
 
-    <!-- Card 6 -->
     <g transform="translate(848, 100)">
       <rect width="116" height="48" rx="6" fill="#281220" stroke="#FF6B8A" stroke-opacity="0.85" stroke-width="1.3" stroke-dasharray="4 3"/>
-      <circle class="pin" cx="58" cy="18" r="4" fill="#FF9EB3"/>
-      <text x="58" y="34" class="tag" text-anchor="middle">06. ???</text>
-      <text x="58" y="44" class="sub" text-anchor="middle">UNSOLVED</text>
+      <circle class="pin" cx="58" cy="17" r="4" fill="#FF9EB3"/>
+      <text x="58" y="33" class="tag" text-anchor="middle">MOJAVE SAND</text>
+      <text x="58" y="43" class="sub" text-anchor="middle">2000 · TOKYO</text>
     </g>
 
     <rect x="0.75" y="0.75" width="998.5" height="182.5" rx="14" fill="none" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1.2"/>

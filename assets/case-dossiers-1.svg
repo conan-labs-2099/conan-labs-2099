@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 412" width="1000" height="412">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0B14"/>
+      <stop offset="100%" stop-color="#19101E"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .id { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #FF8DA8; }
+    .loc { font-family: "Courier New", Consolas, monospace; font-size: 9.5px; fill: #C8BACD; }
+    .title { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; font-weight: 800; fill: #FFFFFF; }
+    .body { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.8px; fill: #D8D0E4; }
+    .code { font-family: "Courier New", Consolas, monospace; font-size: 10.6px; font-weight: 700; letter-spacing: 1px; fill: #FFC2D1; }
+    .note { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-style: italic; fill: #E5A8BA; }
+  </style>
+
+  <!-- CARD 1: JACK THE RIPPER -->
+  <g transform="translate(0, 0)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1888 // WHITECHAPEL</text>
+    <text x="466" y="30" class="loc" text-anchor="end">51°31'N 0°04'W</text>
+    <text x="24" y="54" class="title">Jack the Ripper — London</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Five canonical homicides across East End alleys in 11 weeks.</text>
+    <text x="24" y="108" class="body">•  Police Commissioner ordered the Goulston St. chalk note</text>
+    <text x="24" y="125" class="body">   erased before dawn — no photograph was ever taken.</text>
+    <text x="24" y="148" class="body">•  "Dear Boss" &amp; "From Hell" letters remain disputed artifacts.</text>
+
+    <text x="24" y="182" class="note">100+ historical suspects · Scotland Yard's defining cold case.</text>
+  </g>
+
+  <!-- CARD 2: HINTERKAIFECK -->
+  <g transform="translate(510, 0)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1922 // BAVARIA</text>
+    <text x="466" y="30" class="loc" text-anchor="end">48°35'N 11°19'E</text>
+    <text x="24" y="54" class="title">Hinterkaifeck Farmstead</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Footprints in snow led FROM the woods TO the farm — none left.</text>
+    <text x="24" y="108" class="body">•  Days earlier: footsteps in the attic, vanished keys, an</text>
+    <text x="24" y="125" class="body">   unknown Munich newspaper left inside the house.</text>
+    <text x="24" y="148" class="body">•  Perpetrator stayed for days afterward tending livestock.</text>
+
+    <text x="24" y="182" class="note">Six victims · 2007 police academy review withheld suspect's name.</text>
+  </g>
+
+  <!-- CARD 3: BLACK DAHLIA -->
+  <g transform="translate(0, 216)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1947 // LOS ANGELES</text>
+    <text x="466" y="30" class="loc" text-anchor="end">34°01'N 118°20'W</text>
+    <text x="24" y="54" class="title">The Black Dahlia (E. Short)</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Triggered LAPD's largest postwar homicide investigation.</text>
+    <text x="24" y="108" class="body">•  Anonymous parcel mailed to the Examiner contained Short's</text>
+    <text x="24" y="125" class="body">   birth certificate, photos &amp; address book wiped with gasoline.</text>
+    <text x="24" y="148" class="body">•  50+ false confessions · 150+ suspects formally cleared.</text>
+
+    <text x="24" y="182" class="note">Status: OPEN · One of the oldest unsolved cases in LAPD history.</text>
+  </g>
+
+  <!-- CARD 4: MONSTER OF FLORENCE -->
+  <g transform="translate(510, 216)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1968 // TUSCANY</text>
+    <text x="466" y="30" class="loc" text-anchor="end">43°46'N 11°15'E</text>
+    <text x="24" y="54" class="title">The Monster of Florence</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Eight double homicides across secluded hillsides (1968–1985).</text>
+    <text x="24" y="108" class="body">•  Ballistics linked every crime to one unrecovered Beretta .22</text>
+    <text x="24" y="125" class="body">   firing Winchester Series H copper-plated ammunition.</text>
+    <text x="24" y="148" class="body">•  100,000+ individuals investigated across four decades.</text>
+
+    <text x="24" y="182" class="note">Weapon never found · Convictions overturned or contested.</text>
+  </g>
+</svg>

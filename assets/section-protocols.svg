@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A13"/>
+      <stop offset="100%" stop-color="#1A101E"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1000" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sec { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; fill: #E5A8BA; }
+    .hdr { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; font-size: 19px; font-weight: 800; letter-spacing: 1.5px; fill: #FFFFFF; }
+    .num { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #FF8DA8; }
+    .t { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    .d { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.2px; fill: #CFC7DA; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="220" fill="url(#bg)"/>
+
+    <text x="34" y="32" class="sec">SECTION 03 // 推理記録</text>
+    <text x="966" y="32" class="sec" text-anchor="end" fill="#B699AB">4 CORE PRINCIPLES</text>
+    <text x="34" y="58" class="hdr">INVESTIGATIVE METHODOLOGY</text>
+
+    <!-- 2x2 Protocol Cards -->
+    <g transform="translate(34, 76)">
+      <rect width="456" height="58" rx="9" fill="#0E0E18" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="38" rx="1.5" fill="#FF6B8A"/>
+      <text x="16" y="24" class="num">001</text>
+      <text x="52" y="24" class="t">Preserve the Contradiction</text>
+      <text x="16" y="44" class="d">Never smooth over a detail that clashes with the official narrative.</text>
+    </g>
+
+    <g transform="translate(510, 76)">
+      <rect width="456" height="58" rx="9" fill="#0E0E18" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="38" rx="1.5" fill="#E5A8BA"/>
+      <text x="16" y="24" class="num">002</text>
+      <text x="52" y="24" class="t">Separate Fact from Folklore</text>
+      <text x="16" y="44" class="d">Always trace back to primary logs, timestamps, and raw ciphers.</text>
+    </g>
+
+    <g transform="translate(34, 146)">
+      <rect width="456" height="58" rx="9" fill="#0E0E18" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="38" rx="1.5" fill="#E5A8BA"/>
+      <text x="16" y="24" class="num">003</text>
+      <text x="52" y="24" class="t">Wait for Better Tools</text>
+      <text x="16" y="44" class="d">Z340 waited 51 years. Somerton waited 74. Keep the evidence clean.</text>
+    </g>
+
+    <g transform="translate(510, 146)">
+      <rect width="456" height="58" rx="9" fill="#0E0E18" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="10" width="3" height="38" rx="1.5" fill="#FF6B8A"/>
+      <text x="16" y="24" class="num">004</text>
+      <text x="52" y="24" class="t">One Truth</text>
+      <text x="16" y="44" class="d">A theory can fit nine clues and fail. Truth accounts for all ten.</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="14" fill="none" stroke="#BE647B" stroke-opacity="0.30" stroke-width="1.3"/>
+  </g>
+</svg>
+

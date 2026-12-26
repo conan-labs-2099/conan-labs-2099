@@ -11,80 +11,39 @@
   </defs>
 
   <style>
-    .mono {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 14px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      fill: #F0DCE4;
-    }
-    .tag {
-      font-family: "Courier New", Consolas, "SFMono-Regular", monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      fill: #E5A8BA;
-    }
+    .mono { font-family: "Courier New", Consolas, monospace; font-size: 13.5px; font-weight: 600; letter-spacing: 1.7px; fill: #F0DCE4; }
+    .tag { font-family: "Courier New", Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #E5A8BA; }
     .dot { animation: pulse 1.4s ease-in-out infinite; }
     .cursor { animation: blink 0.9s step-end infinite; }
-
     .msg1 { animation: show1 16s linear infinite; }
     .msg2 { animation: show2 16s linear infinite; }
     .msg3 { animation: show3 16s linear infinite; }
     .msg4 { animation: show4 16s linear infinite; }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.25; }
-    }
-    @keyframes blink {
-      0%, 50% { opacity: 1; }
-      51%, 100% { opacity: 0; }
-    }
-    @keyframes show1 {
-      0%, 22% { opacity: 1; }
-      25%, 97% { opacity: 0; }
-      100% { opacity: 1; }
-    }
-    @keyframes show2 {
-      0%, 24% { opacity: 0; }
-      26%, 47% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes show3 {
-      0%, 49% { opacity: 0; }
-      51%, 72% { opacity: 1; }
-      75%, 100% { opacity: 0; }
-    }
-    @keyframes show4 {
-      0%, 74% { opacity: 0; }
-      76%, 97% { opacity: 1; }
-      100% { opacity: 0; }
-    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+    @keyframes show1 { 0%, 22% { opacity: 1; } 25%, 97% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes show2 { 0%, 24% { opacity: 0; } 26%, 47% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes show3 { 0%, 49% { opacity: 0; } 51%, 72% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes show4 { 0%, 74% { opacity: 0; } 76%, 97% { opacity: 1; } 100% { opacity: 0; } }
   </style>
 
   <g clip-path="url(#clip)">
     <rect width="1000" height="54" fill="url(#bg)"/>
     <rect x="0" y="0" width="5" height="54" fill="#A63858"/>
 
-    <!-- Live indicator pill -->
     <rect x="20" y="15" width="76" height="24" rx="4" fill="#751D36" fill-opacity="0.5" stroke="#BE647B" stroke-opacity="0.6" stroke-width="1"/>
     <circle class="dot" cx="35" cy="27" r="3.5" fill="#FF5A79"/>
-    <text x="46" y="31" class="tag">LIVE</text>
+    <text x="46" y="31" class="tag">OPEN</text>
 
-    <!-- Rotating classified messages -->
     <g>
-      <text class="mono msg1" x="118" y="32">BEIKA DISTRICT // METROPOLITAN INVESTIGATION ARCHIVE</text>
-      <text class="mono msg2" x="118" y="32">SUBJECT: EDOGAWA CONAN  ·  ALIAS: KUDO SHINICHI</text>
-      <text class="mono msg3" x="118" y="32">PRIMARY TARGET: BLACK ORGANIZATION [FILE: APTX-4869]</text>
-      <text class="mono msg4" x="118" y="32">CLEARANCE: LEVEL Ω  ·  ONE TRUTH PREVAILS.</text>
+      <text class="mono msg1" x="118" y="32">HOMICIDE ARCHIVE // WHITECHAPEL [1888] · HINTERKAIFECK [1922]</text>
+      <text class="mono msg2" x="118" y="32">BLACK DAHLIA [1947] · MONSTER OF FLORENCE [1968–1985]</text>
+      <text class="mono msg3" x="118" y="32">ZODIAC [Z13/Z32] · CHICAGO TYLENOL [1982] · UNSOLVED</text>
+      <text class="mono msg4" x="118" y="32">JONBENET [1996] · SETAGAYA TOKYO [2000] · ACTIVE LEADS</text>
     </g>
 
-    <!-- Blinking cursor -->
     <rect class="cursor" x="952" y="18" width="9" height="19" rx="1" fill="#E5A8BA"/>
-
-    <!-- Right status tag -->
-    <text x="938" y="31" class="tag" text-anchor="end" fill="#8B7D92">LOG://001</text>
+    <text x="938" y="31" class="tag" text-anchor="end" fill="#8B7D92">FILE://008</text>
 
     <rect x="0.75" y="0.75" width="998.5" height="52.5" rx="10" fill="none" stroke="#BE647B" stroke-opacity="0.28" stroke-width="1.2"/>
   </g>

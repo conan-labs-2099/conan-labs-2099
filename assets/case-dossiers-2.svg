@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 412" width="1000" height="412">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0B14"/>
+      <stop offset="100%" stop-color="#19101E"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .id { font-family: "Courier New", Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #FF8DA8; }
+    .loc { font-family: "Courier New", Consolas, monospace; font-size: 9.5px; fill: #C8BACD; }
+    .title { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; font-weight: 800; fill: #FFFFFF; }
+    .body { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.8px; fill: #D8D0E4; }
+    .code { font-family: "Courier New", Consolas, monospace; font-size: 10.8px; font-weight: 700; letter-spacing: 1.2px; fill: #FFC2D1; }
+    .note { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11px; font-style: italic; fill: #E5A8BA; }
+  </style>
+
+  <!-- CARD 5: ZODIAC KILLER -->
+  <g transform="translate(0, 0)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1969 // CALIFORNIA</text>
+    <text x="466" y="30" class="loc" text-anchor="end">BAY AREA · 1968–69</text>
+    <text x="24" y="54" class="title">The Zodiac Killer</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="84" class="body">Z408 solved in 1969. Z340 solved Dec 2020 (51 yrs later).</text>
+    <text x="24" y="100" class="body">Two taunting cryptograms remain officially unbroken:</text>
+
+    <rect x="24" y="110" width="442" height="52" rx="7" fill="#0B0B13" stroke="#BE647B" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="38" y="130" class="code">Z13:   A E N ⊕ 8 K 8 M 8 ⊥ N A M</text>
+    <text x="38" y="149" class="code">Z32:   Mt. Diablo radians map cipher</text>
+
+    <text x="24" y="182" class="note">Active FBI / SFPD file · Perpetrator never identified.</text>
+  </g>
+
+  <!-- CARD 6: CHICAGO TYLENOL -->
+  <g transform="translate(510, 0)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1982 // ILLINOIS</text>
+    <text x="466" y="30" class="loc" text-anchor="end">41°53'N 87°38'W</text>
+    <text x="24" y="54" class="title">Chicago Tylenol Murders</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Seven victims after tampered capsules placed on store shelves.</text>
+    <text x="24" y="108" class="body">•  Triggered a 31-million-bottle recall and created modern</text>
+    <text x="24" y="125" class="body">   federal tamper-evident packaging laws worldwide.</text>
+    <text x="24" y="148" class="body">•  Author of $1M extortion note never linked to the poisoning.</text>
+
+    <text x="24" y="182" class="note">Primary suspect died 2023 without charges · Case remains open.</text>
+  </g>
+
+  <!-- CARD 7: JONBENET RAMSEY -->
+  <g transform="translate(0, 216)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-1996 // COLORADO</text>
+    <text x="466" y="30" class="loc" text-anchor="end">40°00'N 105°16'W</text>
+    <text x="24" y="54" class="title">JonBenét Ramsey Case</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  2.5-page handwritten ransom note left on the home staircase</text>
+    <text x="24" y="104" class="body">   demanding $118,000 — exact amount of father's annual bonus.</text>
+    <text x="24" y="127" class="body">•  Unknown male DNA profile logged in FBI CODIS (UM1).</text>
+    <text x="24" y="149" class="body">•  Note was written using a notepad &amp; pen from inside the house.</text>
+
+    <text x="24" y="182" class="note">Active Boulder PD cold case · Re-examined with modern DNA tech.</text>
+  </g>
+
+  <!-- CARD 8: SETAGAYA FAMILY -->
+  <g transform="translate(510, 216)">
+    <rect width="490" height="196" rx="13" fill="url(#cardBg)" stroke="#BE647B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="30" class="id">FILE CF-2000 // TOKYO, JAPAN</text>
+    <text x="466" y="30" class="loc" text-anchor="end">35°39'N 139°36'E</text>
+    <text x="24" y="54" class="title">Setagaya Family Murders</text>
+    <line x1="24" y1="64" x2="466" y2="64" stroke="#BE647B" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="24" y="86" class="body">•  Killer lingered ~10 hours eating ice cream &amp; using the PC.</text>
+    <text x="24" y="108" class="body">•  Left full DNA, fingerprints, rare clothing &amp; a hip bag</text>
+    <text x="24" y="125" class="body">   containing sand traced to the Mojave Desert (California).</text>
+    <text x="24" y="148" class="body">•  280,000+ Tokyo MPD officers assigned since Dec 2000.</text>
+
+    <text x="24" y="182" class="note">Japan's most infamous unsolved homicide · ¥20M reward open.</text>
+  </g>
+</svg>
